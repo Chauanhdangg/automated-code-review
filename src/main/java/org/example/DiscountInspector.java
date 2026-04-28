@@ -12,9 +12,9 @@ public class DiscountInspector {
             throw new  IllegalArgumentException("Price can not be negative.");
         }
         double discount;
-        if ("GUEST".equals(memberType))
+        if ("GUEST".equals(memberType)) {
             discount = 0;
-        else if ("MEMBER".equals(memberType)) {
+        } else if ("MEMBER".equals(memberType)) {
             discount = (price < 100) ? 0.05 : 0.10;
         } else if ("VIP".equals(memberType)) {
             discount = (price < 100) ? 0.15 : 0.20;
