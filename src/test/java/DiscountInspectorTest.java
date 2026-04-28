@@ -26,7 +26,7 @@ public class DiscountInspectorTest {
     @Test
     public void testNegativePrice() {
         assertThrows(IllegalArgumentException.class, () -> {
-            inspector.calculateDiscount(-10);
+            inspector.calculateDiscount(-10, "VIP");
         });
     }
 
